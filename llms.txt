@@ -1,0 +1,19 @@
+# ecommerce-citation-collector-citation-collect-ecommerce-type
+
+> Typed TypeScript service that deduplicates ecommerce research citations and archives order notes.
+
+## What this repository proves
+
+User outcome: A focused order-shaped workflow for collecting, deduplicating, and archiving research sources.
+Use case: research notes
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `baseURL: "https://api.infrai.cc/v1"`
+
+Infrai capabilities used: web.search, web.scrape, storage.object.put
+Runnable entry points: see README.md
+Verification sources: `src/citation_collect.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
